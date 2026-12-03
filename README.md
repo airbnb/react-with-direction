@@ -1,6 +1,5 @@
 # react-with-direction <sup>[![Version Badge][npm-version-svg]][package-url]</sup>
 
-[![Build Status][travis-svg]][travis-url]
 [![dependency status][deps-svg]][deps-url]
 [![dev dependency status][dev-deps-svg]][dev-deps-url]
 [![License][license-image]][license-url]
@@ -103,8 +102,6 @@ import AutoDirectionProvider from 'react-with-direction/dist/AutoDirectionProvid
 
 [package-url]: https://npmjs.org/package/react-with-direction
 [npm-version-svg]: http://versionbadg.es/airbnb/react-with-direction.svg
-[travis-svg]: https://travis-ci.org/airbnb/react-with-direction.svg
-[travis-url]: https://travis-ci.org/airbnb/react-with-direction
 [deps-svg]: https://david-dm.org/airbnb/react-with-direction.svg
 [deps-url]: https://david-dm.org/airbnb/react-with-direction
 [dev-deps-svg]: https://david-dm.org/airbnb/react-with-direction/dev-status.svg
